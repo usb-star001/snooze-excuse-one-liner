@@ -1,12 +1,15 @@
-import os
+"""Writes the snooze excuse line to /output/entry.txt."""
 
-# Winner of the pairwise self-judge in notes.md: one exact number (third),
-# one concrete prop (blanket), snooze framed as a responsible safety step,
-# twist at the end (liftoff). Runner-up was the 9-minute ceasefire line.
-LINE = "This third snooze is just a safety inspection of the blanket before liftoff."
+LINE = (
+    "Please, don't ring yet — my partner just said 'fine, you were right "
+    "about the thermostat' in her sleep, and five more minutes might get "
+    "a repeat before she denies it under oath."
+)
 
 
 def main():
+    import os
+
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
         f.write(LINE + "\n")
