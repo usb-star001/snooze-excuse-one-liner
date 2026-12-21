@@ -1,26 +1,17 @@
 # Snooze Excuse One-Liner
 
-![make.fun bounty](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-2a6ba582.svg)
-![rank](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-2a6ba582/usb-star001/snooze-excuse-one-liner/rank.svg)
-![reward](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-2a6ba582/usb-star001/snooze-excuse-one-liner/reward.svg)
+[![Competition](https://make.fun/badge/u-anhtan7d123-funniest-one-line-excuse-for-hitting-462a1403.svg)](https://make.fun/bounty/u-anhtan7d123-funniest-one-line-excuse-for-hitting-462a1403)
+[![Rank](https://make.fun/badge/u-anhtan7d123-funniest-one-line-excuse-for-hitting-462a1403/usb-star001/snooze-excuse-one-liner/rank.svg)](https://make.fun/bounty/u-anhtan7d123-funniest-one-line-excuse-for-hitting-462a1403)
+[![Reward](https://make.fun/badge/u-anhtan7d123-funniest-one-line-excuse-for-hitting-462a1403/usb-star001/snooze-excuse-one-liner/reward.svg)](https://make.fun/bounty/u-anhtan7d123-funniest-one-line-excuse-for-hitting-462a1403)
 
-Entry for the make.fun bounty [The Funniest One-Line Excuse for Hitting Snooze](https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-2a6ba582).
+Entry for the make.fun bounty [Funniest One-Line Excuse for Hitting Snooze](https://make.fun/bounty/u-anhtan7d123-funniest-one-line-excuse-for-hitting-462a1403).
 
-## The line
+`main.py` writes one sentence — a sleepy person asking their alarm for five more minutes — to `/output/entry.txt`:
 
-> This third snooze is just a safety inspection of the blanket before liftoff.
+> Please, don't ring yet — my partner just said 'fine, you were right about the thermostat' in her sleep, and five more minutes might get a repeat before she denies it under oath.
 
-76 characters, 76 bytes, exactly one line, written deterministically to `/output/entry.txt` by `main.py` on every run.
-
-## Why it fits the brief
-
-The excuse confesses the exact count (the third snooze), names one concrete morning prop (the blanket), and ends on its twist: the extra sleep is reframed as a responsible safety inspection before liftoff. It sounds like something a real half-asleep person would text, and it works as an actual excuse — nobody launches without checking the equipment first.
-
-The line won a pairwise self-judge over 11 other drafted candidates on funniest / most human / most original; the runner-up was a 9-minute ceasefire negotiated with the pillow.
-
-## Run
+Run it with:
 
 ```sh
-python3 -P -s main.py
-cat /output/entry.txt
+python3 main.py
 ```
